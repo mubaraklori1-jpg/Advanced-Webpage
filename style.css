@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: olive;
+}
+
+nav img{
+    width: 75px;
+    height: 55px;
+    margin-top: 8px;
+    margin-left: 2px;
+}
+
+.navlinks li{
+    display: inline-flex;
+    padding: 30px;
+    margin-left: 9%;
+}
+
+.header{
+    background-image: url(header.jpg);
+    background-size: cover;
+    min-height: 100vh;
+    background-position: center;
+    position: relative;
+}
+
+nav a{
+    text-decoration: none;
+    list-style: none;
+    color: white;
+    padding-bottom: 10%;
+}
+
+.welcome p{
+    color: white;
+    text-align: center;
+    font-size: x-large;
+    padding: 3%;
+}
+
+footer{
+    color: black;
+    text-align: center;
+    font-size: larger;
+    padding: 5%;
+    font-weight: bolder;
+}
+
+form{
+    justify-self: center;
+    padding-top: 3%;
+    padding-bottom: 5%;
+}
+
+h2{
+    text-align: center;
+    padding-top: 5%;
+}
+
+input{
+    text-align: center;
+    font-size: 12px;
+}
